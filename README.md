@@ -41,13 +41,13 @@ Click the Run button to build and launch the app on an emulator
 
 ## Screenshots
 
-<img width="270" height="1600" alt="image" src="https://github.com/user-attachments/assets/57e38370-edfb-4aba-8dcb-8ce05c5b1c24" />
+<img width="200" height="1600" alt="image" src="https://github.com/user-attachments/assets/57e38370-edfb-4aba-8dcb-8ce05c5b1c24" />
 
-<img width="270" height="1600" alt="image" src="https://github.com/user-attachments/assets/3dbea02c-5cf7-470a-b8b1-c6a8b6fa7106" />
+<img width="200" height="1600" alt="image" src="https://github.com/user-attachments/assets/3dbea02c-5cf7-470a-b8b1-c6a8b6fa7106" />
 
-<img width="270" height="1600" alt="image" src="https://github.com/user-attachments/assets/90e9845b-6cdb-4171-a67e-7c20bcc262ea" />
+<img width="200" height="1600" alt="image" src="https://github.com/user-attachments/assets/90e9845b-6cdb-4171-a67e-7c20bcc262ea" />
 
-<img width="270" height="1600" alt="image" src="https://github.com/user-attachments/assets/491fb487-acf9-434b-a9f4-7c1654cf8770" />
+<img width="200" height="1600" alt="image" src="https://github.com/user-attachments/assets/491fb487-acf9-434b-a9f4-7c1654cf8770" />
 
 ## Video
 Click the link below to watch the video
